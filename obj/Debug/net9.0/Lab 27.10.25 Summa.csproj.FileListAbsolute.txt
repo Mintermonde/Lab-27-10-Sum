@@ -1,0 +1,14 @@
+C:\Users\h123\source\repos\Lab 27.10.25 Summa\Lab 27.10.25 Summa\bin\Debug\net9.0\Lab 27.10.25 Summa.exe
+C:\Users\h123\source\repos\Lab 27.10.25 Summa\Lab 27.10.25 Summa\bin\Debug\net9.0\Lab 27.10.25 Summa.deps.json
+C:\Users\h123\source\repos\Lab 27.10.25 Summa\Lab 27.10.25 Summa\bin\Debug\net9.0\Lab 27.10.25 Summa.runtimeconfig.json
+C:\Users\h123\source\repos\Lab 27.10.25 Summa\Lab 27.10.25 Summa\bin\Debug\net9.0\Lab 27.10.25 Summa.dll
+C:\Users\h123\source\repos\Lab 27.10.25 Summa\Lab 27.10.25 Summa\bin\Debug\net9.0\Lab 27.10.25 Summa.pdb
+C:\Users\h123\source\repos\Lab 27.10.25 Summa\Lab 27.10.25 Summa\obj\Debug\net9.0\Lab 27.10.25 Summa.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\h123\source\repos\Lab 27.10.25 Summa\Lab 27.10.25 Summa\obj\Debug\net9.0\Lab 27.10.25 Summa.AssemblyInfoInputs.cache
+C:\Users\h123\source\repos\Lab 27.10.25 Summa\Lab 27.10.25 Summa\obj\Debug\net9.0\Lab 27.10.25 Summa.AssemblyInfo.cs
+C:\Users\h123\source\repos\Lab 27.10.25 Summa\Lab 27.10.25 Summa\obj\Debug\net9.0\Lab 27.10.25 Summa.csproj.CoreCompileInputs.cache
+C:\Users\h123\source\repos\Lab 27.10.25 Summa\Lab 27.10.25 Summa\obj\Debug\net9.0\Lab 27.10.25 Summa.dll
+C:\Users\h123\source\repos\Lab 27.10.25 Summa\Lab 27.10.25 Summa\obj\Debug\net9.0\refint\Lab 27.10.25 Summa.dll
+C:\Users\h123\source\repos\Lab 27.10.25 Summa\Lab 27.10.25 Summa\obj\Debug\net9.0\Lab 27.10.25 Summa.pdb
+C:\Users\h123\source\repos\Lab 27.10.25 Summa\Lab 27.10.25 Summa\obj\Debug\net9.0\Lab 27.10.25 Summa.genruntimeconfig.cache
+C:\Users\h123\source\repos\Lab 27.10.25 Summa\Lab 27.10.25 Summa\obj\Debug\net9.0\ref\Lab 27.10.25 Summa.dll
